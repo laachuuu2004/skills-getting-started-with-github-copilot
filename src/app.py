@@ -66,7 +66,7 @@ activities = {
     "Debate Team": {
         "description": "Practice research, public speaking, and persuasive debate",
         "schedule": "Tuesdays, 3:30 PM - 5:00 PM",
-        "max_participants": 16,
+        "max_participants": 17,
         "participants": []
     },
     "Science Olympiad": {
